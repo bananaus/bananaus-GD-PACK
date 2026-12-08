@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>frames</key>
+	<dict>
+		<key>m336.random-song/RS_randomSprite_001.png</key>
+		<dict>
+			<key>spriteOffset</key>
+			<string>{0,-0}</string>
+			<key>spriteSize</key>
+			<string>{28,31}</string>
+			<key>spriteSourceSize</key>
+			<string>{28,31}</string>
+			<key>textureRect</key>
+			<string>{{0,0},{28,31}}</string>
+			<key>textureRotated</key>
+			<true/>
+		</dict>
+		<key>m336.random-song/RS_randomSprite_002.png</key>
+		<dict>
+			<key>spriteOffset</key>
+			<string>{0,-0}</string>
+			<key>spriteSize</key>
+			<string>{28,31}</string>
+			<key>spriteSourceSize</key>
+			<string>{28,31}</string>
+			<key>textureRect</key>
+			<string>{{0,30},{28,31}}</string>
+			<key>textureRotated</key>
+			<true/>
+		</dict>
+	</dict>
+	<key>metadata</key>
+	<dict>
+		<key>format</key>
+		<integer>3</integer>
+		<key>realTextureFileName</key>
+		<string>m336.random-song/ButtonFramesSheet.png</string>
+		<key>size</key>
+		<string>{31,58}</string>
+		<key>textureFileName</key>
+		<string>m336.random-song/ButtonFramesSheet.png</string>
+	</dict>
+</dict>
+</plist>

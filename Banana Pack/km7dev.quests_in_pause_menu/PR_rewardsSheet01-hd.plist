@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>frames</key>
+	<dict>
+		<key>km7dev.quests_in_pause_menu/noPath.png</key>
+		<dict>
+			<key>spriteOffset</key>
+			<string>{-1.5,1.5}</string>
+			<key>spriteSize</key>
+			<string>{70,78}</string>
+			<key>spriteSourceSize</key>
+			<string>{95,101}</string>
+			<key>textureRect</key>
+			<string>{{0,0},{70,78}}</string>
+			<key>textureRotated</key>
+			<true/>
+		</dict>
+		<key>km7dev.quests_in_pause_menu/quests.png</key>
+		<dict>
+			<key>spriteOffset</key>
+			<string>{0,-0}</string>
+			<key>spriteSize</key>
+			<string>{100,106}</string>
+			<key>spriteSourceSize</key>
+			<string>{100,106}</string>
+			<key>textureRect</key>
+			<string>{{0,72},{100,106}}</string>
+			<key>textureRotated</key>
+			<true/>
+		</dict>
+		<key>km7dev.quests_in_pause_menu/rewards.png</key>
+		<dict>
+			<key>spriteOffset</key>
+			<string>{0,-0}</string>
+			<key>spriteSize</key>
+			<string>{100,100}</string>
+			<key>spriteSourceSize</key>
+			<string>{100,100}</string>
+			<key>textureRect</key>
+			<string>{{0,174},{100,100}}</string>
+			<key>textureRotated</key>
+			<false/>
+		</dict>
+	</dict>
+	<key>metadata</key>
+	<dict>
+		<key>format</key>
+		<integer>3</integer>
+		<key>realTextureFileName</key>
+		<string>km7dev.quests_in_pause_menu/PR_rewardsSheet01-hd.png</string>
+		<key>size</key>
+		<string>{106,274}</string>
+		<key>textureFileName</key>
+		<string>km7dev.quests_in_pause_menu/PR_rewardsSheet01-hd.png</string>
+	</dict>
+</dict>
+</plist>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>frames</key>
+	<dict>
+		<key>grian.art_importer/pixelArtToolBtn.png</key>
+		<dict>
+			<key>spriteOffset</key>
+			<string>{15,-37}</string>
+			<key>spriteSize</key>
+			<string>{918,846}</string>
+			<key>spriteSourceSize</key>
+			<string>{1000,1000}</string>
+			<key>textureRect</key>
+			<string>{{0,0},{918,846}}</string>
+			<key>textureRotated</key>
+			<false/>
+		</dict>
+	</dict>
+	<key>metadata</key>
+	<dict>
+		<key>format</key>
+		<integer>3</integer>
+		<key>realTextureFileName</key>
+		<string>grian.art_importer/ImageButton-uhd.png</string>
+		<key>size</key>
+		<string>{918,846}</string>
+		<key>textureFileName</key>
+		<string>grian.art_importer/ImageButton-uhd.png</string>
+	</dict>
+</dict>
+</plist>

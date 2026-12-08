@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>frames</key>
+	<dict>
+		<key>undefined0.icon_ninja/bomb.png</key>
+		<dict>
+			<key>spriteOffset</key>
+			<string>{-1.5,2.5}</string>
+			<key>spriteSize</key>
+			<string>{63,65}</string>
+			<key>spriteSourceSize</key>
+			<string>{66,70}</string>
+			<key>textureRect</key>
+			<string>{{0,0},{63,65}}</string>
+			<key>textureRotated</key>
+			<true/>
+		</dict>
+	</dict>
+	<key>metadata</key>
+	<dict>
+		<key>format</key>
+		<integer>3</integer>
+		<key>realTextureFileName</key>
+		<string>undefined0.icon_ninja/bombforhuesprite.png</string>
+		<key>size</key>
+		<string>{65,63}</string>
+		<key>textureFileName</key>
+		<string>undefined0.icon_ninja/bombforhuesprite.png</string>
+	</dict>
+</dict>
+</plist>
