@@ -10,6 +10,9 @@ bananaus tarafından yapılmış, muz renkli, el çizimi tarzında bir Geometry 
 - Balon tarzı "LEVEL COMPLETE", "PRACTICE COMPLETE" ve "NEW BEST :)" yazıları
 - Yuvarlak oyun içi yazı tipi ve muz şeklinde % işareti
 - Geode, Globed ve diğer modların dokuları da aynı renklerde
+- Altın çerçeveli, köşeleri muz şeklinde uyarı pencereleri (Better Progression Tier menüsü dahil)
+- GDDP (Demon Progression) modunun PROGRESSION butonu ve menüsü muz temasında
+- Oluşturucu menüsünün köşesinde üstünde muzlar olan merdiven
 
 ## Kurulum
 1. [Geode](https://geode-sdk.org) ve **Texture Loader** modunu kur.
